@@ -4,7 +4,7 @@ Some screenshots of our tools. Descriptions will be written soon.
 ![](https://github.com/ApiO/pgtech/blob/master/docs//tool.center.jpg)
 
 ### Compile server
-![](https://github.com/ApiO/pgtech/blob/master/docs//compile.server.jpg=)
+![](https://github.com/ApiO/pgtech/blob/master/docs//compile.server.jpg)
 
 ### Level editor
 ![](https://github.com/ApiO/pgtech/blob/master/docs//level.editor.0.jpg)
