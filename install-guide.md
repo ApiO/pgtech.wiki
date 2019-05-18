@@ -14,9 +14,9 @@ A clean installer will be publish this year I hope and the windows dependency wi
 ### Engine depencies install
 
 
-Download pgtech-libs source.
+Download [pgtech-libs](https://github.com/ApiO/pgtech-libs) source.
 
-Placer le dossier pgtech-lib au même niveau que le répertoire pgtech 
+Placer le dossier pgtech-lib au même niveau que le répertoire pgtech.
 
 Run in pgtech-libs:
 - pgtech-libs\soloud-20140622\platform\win32\init.bat
@@ -39,7 +39,7 @@ Copier les lib static aux emplacements suivant:
 
 ## New project
 
-* Download [pgetch empty project](https://bitbucket.org/Drio/pgtech-empty-project/overview)
+* Download [pgetch empty project](https://github.com/ApiO/pgtech-empty-project)
 * Open: init.bat and set PGTECH_DIR variable
 * Run init.bat
 
