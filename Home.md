@@ -8,9 +8,9 @@ Right now the solution is far to be sexy to use : this will not be its final for
 ## Content
 
 * [Install guide](https://github.com/ApiO/pgtech/wiki/install%20guide) 
-* [Engine API](https://github.com/ApiO/pgtech/blob/master/lib_engine/include/engine/pge.h) (yes, the `h` file)
+* [Engine API](https://github.com/ApiO/pgtech/wiki/Engine-Api)
 * [Engine dependencies](https://github.com/ApiO/pgtech/wiki/dependencies)
-* Tools documentations
+* [Tools](https://github.com/ApiO/pgtech/wiki/Tools)
 
 
 Have fun!
